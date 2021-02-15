@@ -1,0 +1,5 @@
+- Install Proxmox on systems
+- Create Proxmox cluster
+- Make a Ubuntu template VM for faster VM deployments
+  - Convert to template after install and shutdown
+- Clone base image to create management (mgmt) VM
