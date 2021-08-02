@@ -5,3 +5,7 @@ For solutions deployed outside of containers (like the Docker hosts) should be s
 - Create user 'dakota'
 - Turn off password on sudo prompt
 - Copy private key to authorized_users file
+
+
+## How to make a Ubuntu 20.04 template
+https://norocketscience.at/deploy-proxmox-virtual-machines-using-cloud-init/
