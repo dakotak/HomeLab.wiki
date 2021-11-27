@@ -8,3 +8,22 @@ This page covers things I would like to deploy in the lab.
 - App portal/Dashboard (Show links to all UIs)
 - Environment overview Dashboard
   - Shows all hosts, status, IPs, etc
+
+- Network Service/host discovery
+- Host/Asset inventory management
+
+## Host/Asset/Service Discovery and Management
+
+### Tools that may help
+- [Netbox](https://github.com/netbox-community/netbox)
+
+### Things to Track
+- OS Name and version
+- Network interfaces (MAC/IP addresses)
+- Physical/Virtual
+- Description
+- Role
+- Vendor/Make/Model
+- Has SSH/Web UI Link
+- Users?
+
