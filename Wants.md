@@ -8,7 +8,8 @@ This page covers things I would like to deploy in the lab.
 - App portal/Dashboard (Show links to all UIs)
 - Environment overview Dashboard
   - Shows all hosts, status, IPs, etc
-
+- Container registry
+  - GitLab?
 - Network Service/host discovery
 - Host/Asset inventory management
 
