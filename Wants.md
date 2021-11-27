@@ -26,4 +26,9 @@ This page covers things I would like to deploy in the lab.
 - Vendor/Make/Model
 - Has SSH/Web UI Link
 - Users?
+- SNMP Information
+- Monitoring Information
+  - In Zabbix?
+  - Log collection?
+
 
