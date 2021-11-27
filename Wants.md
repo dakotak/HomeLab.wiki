@@ -31,5 +31,8 @@ This page covers things I would like to deploy in the lab.
 - Monitoring Information
   - In Zabbix?
   - Log collection?
+- Static or DHCP IP addresses
+- DNS entry?
+
 
 
