@@ -11,3 +11,6 @@
 ### Other Services
 - [ ] **Git** (GitLab/gogs?)
 
+# Other
+- [ ] Include basic monitoring and log forwarding in base image (supports host discovery)
+
